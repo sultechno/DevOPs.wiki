@@ -1,9 +1,5 @@
 
 ````markdown
-# 
-
----
-
 ## 1. Error Handling
 If the cluster does not start after shutdown:
 
